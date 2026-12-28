@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Balada Cerita (@baladaceritaa) — Panduan & Checklist Shotlist Wisuda</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- jsPDF for PDF Report Export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- Google Fonts: Inter (clean modern Helvetica-like sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#2A0812',
+            creamDark: '#1E050C',
+            espresso: '#FDF8FA',
+            espressoMuted: 'rgba(248, 232, 238, 0.72)',
+            terracotta: '#D95B7A',
+            terracottaDark: '#B83D5E',
+            gold: '#F2B6C6',
+            sage: '#4FD1A5',
+            borderWarm: 'rgba(255, 224, 234, 0.16)',
+            wineDeep: '#16040A',
+            wineMid: '#3B0A1A',
+            wineGlow: '#6E142D',
+          },
+          fontFamily: {
+            serif: ['"Helvetica Neue"', 'Helvetica', 'Inter', 'Arial', 'sans-serif'],
+            sans: ['"Helvetica Neue"', 'Helvetica', 'Inter', 'Arial', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 20px 50px -15px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.16)',
+            card: '0 10px 30px -10px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #16040A;
+      color: #FDF8FA;
+      font-family: "Helvetica Neue", Helvetica, Inter, Arial, sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    /* Wine gradient ambient backdrop for tempered glass depth */
+    .editorial-bg {
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(168, 36, 72, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 88% 15%, rgba(110, 20, 45, 0.55) 0%, transparent 48%),
+        radial-gradient(circle at 50% 85%, rgba(138, 28, 60, 0.35) 0%, transparent 55%),
+        linear-gradient(145deg, #16040A 0%, #2C0714 48%, #470C20 100%);
+      background-attachment: fixed;
+    }
+
+    /* Tempered glass surface effect on white utility cards */
+    .bg-white,
+    .bg-white\/80,
+    .bg-white\/90 {
+      background-color: rgba(255, 255, 255, 0.08) !important;
+      backdrop-filter: blur(22px) saturate(150%);
+      -webkit-backdrop-filter: blur(22px) saturate(150%);
+      border-color: rgba(255, 224, 234, 0.18) !important;
+    }
+
+    .bg-cream,
+    .bg-cream\/90,
+    .bg-cream\/70,
+    .bg-cream\/45,
+    .bg-creamDark\/60,
+    .bg-\[\#F5EFE6\] {
+      background-color: rgba(24, 5, 11, 0.48) !important;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    header.sticky {
+      background-color: rgba(22, 4, 10, 0.65) !important;
+      border-color: rgba(255, 224, 234, 0.14) !important;
+    }
+
+    input,
+    textarea {
+      color: #FDF8FA !important;
+      background-color: rgba(20, 4, 9, 0.52) !important;
+      border-color: rgba(255, 224, 234, 0.18) !important;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: rgba(248, 232, 238, 0.42) !important;
+    }
+
+    input:focus,
+    textarea:focus {
+      background-color: rgba(34, 7, 16, 0.72) !important;
+      border-color: #D95B7A !important;
+    }
+
+    /* Custom checkbox styling */
+    .shot-checkbox:checked + .shot-box {
+      background-color: #4FD1A5;
+      border-color: #4FD1A5;
+    }
+
+    .shot-checkbox:checked + .shot-box svg {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    /* Hide scrollbars cleanly on horizontal filter bar on small screens */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="editorial-bg min-h-screen antialiased selection:bg-terracotta/20 selection:text-espresso">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 border-b border-borderWarm/80 bg-cream/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="flex h-9 w-9 items-center justify-center rounded-full bg-espresso text-cream font-serif text-lg font-semibold tracking-wide transition group-hover:bg-terracotta">
+          B
+        </span>
+        <div class="leading-tight">
+          <div class="font-serif text-lg font-bold tracking-tight text-espresso sm:text-xl">
+            Balada Cerita
+          </div>
+          <div class="text-[11px] font-medium text-terracotta">@baladaceritaa · Field Guide</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-sm font-medium text-espressoMuted md:flex">
+        <a href="#referensi" class="transition hover:text-espresso">Referensi Gaya</a>
+        <a href="#sesi" class="transition hover:text-espresso">Info Sesi</a>
+        <a href="#checklist" class="transition hover:text-espresso">Shotlist</a>
+        <a href="#kirim-wa" class="transition hover:text-espresso">Laporan WA</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          id="openWaModalBtn"
+          class="inline-flex items-center gap-1.5 rounded-full border border-borderWarm bg-white px-3.5 py-2 text-xs font-semibold text-espresso shadow-xs transition hover:border-terracotta hover:text-terracotta sm:text-sm"
+          title="Atur Nomor WhatsApp Admin"
+        >
+          <svg class="h-4 w-4 text-sage" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span>WA Admin</span>
+        </button>
+
+        <a
+          href="#checklist"
+          class="inline-flex items-center gap-1.5 rounded-full bg-terracotta px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-terracottaDark sm:text-sm"
+        >
+          <span>Buka Shotlist</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Toast / Status Notification Banner -->
+  <div
+    id="toastBanner"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 translate-y-4 opacity-0 transition-all duration-300"
+  >
+    <div class="flex items-center gap-2.5 rounded-full bg-espresso px-5 py-3 text-xs font-medium text-cream shadow-lg sm:text-sm">
+      <span class="h-2 w-2 rounded-full bg-gold"></span>
+      <span id="toastMessage">Perubahan tersimpan otomatis.</span>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="top" class="mx-auto max-w-6xl px-4 pb-24 pt-8 sm:px-6 sm:pt-12">
+
+    <!-- 1. Hero Section -->
+    <section class="relative overflow-hidden rounded-3xl border border-borderWarm bg-white/80 p-6 shadow-soft sm:p-10 lg:p-12">
+      <div class="grid items-center gap-8 lg:grid-cols-12">
+        <div class="space-y-5 lg:col-span-7">
+          <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-gold/40 bg-cream px-3.5 py-1.5 text-xs font-semibold text-espressoMuted">
+            <span class="h-2 w-2 rounded-full bg-terracotta"></span>
+            <span>Panduan Lapangan Resmi · Balada Cerita</span>
+            <span class="text-gold">•</span>
+            <span class="text-terracotta">@baladaceritaa</span>
+          </div>
+
+          <h1 class="font-serif text-4xl font-bold leading-[1.08] tracking-tight text-espresso sm:text-5xl lg:text-[3.4rem]">
+            Setiap langkah wisuda punya <span class="italic font-semibold text-terracotta">cerita</span> yang layak diabadikan utuh.
+          </h1>
+
+          <p class="max-w-2xl text-sm leading-relaxed text-espressoMuted sm:text-base">
+            Halaman panduan dan <strong class="font-semibold text-espresso">shotlist interaktif</strong> untuk tim fotografer lapangan <strong class="font-semibold text-espresso">Balada Cerita</strong>. Mulai dari <span class="italic">full body</span>, detail atribut, <span class="italic">fisheye</span> penuh energi, hingga momen keluarga &amp; <span class="italic">candid</span>—semua bisa dicentang langsung di lokasi dan dikirim laporannya ke WhatsApp Admin.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a
+              href="#checklist"
+              class="inline-flex items-center justify-center gap-2 rounded-xl bg-espresso px-5 py-3 text-sm font-semibold text-cream shadow-sm transition hover:bg-terracotta"
+            >
+              <span>Mulai Checklist Sesi</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+
+            <a
+              href="#kirim-wa"
+              class="inline-flex items-center justify-center gap-2 rounded-xl border border-sage/40 bg-sage/10 px-5 py-3 text-sm font-semibold text-sage transition hover:bg-sage hover:text-white"
+            >
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+              </svg>
+              <span>Kirim Laporan ke WA Admin</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Hero Summary Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl border border-borderWarm bg-cream p-5 sm:p-6">
+            <div class="flex items-center justify-between border-b border-borderWarm pb-4">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-espressoMuted">Status Sesi Aktif</p>
+                <p id="heroClientName" class="mt-0.5 font-serif text-2xl font-bold text-espresso">
+                  Belum Diisi
+                </p>
+              </div>
+              <span class="rounded-full bg-sage/15 px-3 py-1 text-xs font-semibold text-sage">
+                Auto-Save
+              </span>
+            </div>
+
+            <div class="mt-4 space-y-3">
+              <div class="flex items-baseline justify-between text-sm">
+                <span class="text-espressoMuted">Progres Shotlist</span>
+                <span id="heroProgressText" class="font-bold text-espresso">0 / 0 (0%)</span>
+              </div>
+              <div class="h-2.5 w-full overflow-hidden rounded-full bg-creamDark">
+                <div
+                  id="heroProgressBar"
+                  class="h-full rounded-full bg-terracotta transition-all duration-300"
+                  style="width: 0%"
+                ></div>
+              </div>
+            </div>
+
+            <dl class="mt-5 grid grid-cols-2 gap-3 text-xs">
+              <div class="rounded-xl border border-borderWarm/80 bg-white p-3">
+                <dt class="text-espressoMuted">Rasio Ideal</dt>
+                <dd class="mt-0.5 font-semibold text-espresso">70% Portrait · 30% Landscape</dd>
+              </div>
+              <div class="rounded-xl border border-borderWarm/80 bg-white p-3">
+                <dt class="text-espressoMuted">WA Admin Tujuan</dt>
+                <dd id="heroWaDisplay" class="mt-0.5 truncate font-semibold text-sage">+62 853-7386-3898</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Visual Reference / Moodboard Section (@baladaceritaa) -->
+    <section id="referensi" class="mt-12">
+      <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Referensi Visual &amp; Arah Gaya</span>
+          <h2 class="mt-1 font-serif text-3xl font-bold text-espresso sm:text-4xl">
+            Acuan Estetika <span class="italic font-semibold">@baladaceritaa</span>
+          </h2>
+        </div>
+        <p class="max-w-md text-xs leading-relaxed text-espressoMuted sm:text-sm">
+          Tim fotografer menjadikan karakter <strong class="text-espresso">@baladaceritaa</strong> sebagai patokan rasa: hangat, bercerita, rapi secara komposisi, namun tetap hidup dan tidak kaku.
+        </p>
+      </div>
+
+      <!-- Core Style Pillars -->
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="rounded-2xl border border-borderWarm bg-white p-5 shadow-card">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-terracotta/12 text-terracotta font-serif text-lg font-bold">
+            01
+          </div>
+          <h3 class="mt-3.5 font-serif text-xl font-bold text-espresso">Warm &amp; Natural Tone</h3>
+          <p class="mt-1.5 text-xs leading-relaxed text-espressoMuted sm:text-sm">
+            Warna hangat yang bersih dan alami, menjaga warna kulit tetap cerah dan nyaman dipandang tanpa kontras berlebihan.
+          </p>
+        </article>
+
+        <article class="rounded-2xl border border-borderWarm bg-white p-5 shadow-card">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gold/20 text-espresso font-serif text-lg font-bold">
+            02
+          </div>
+          <h3 class="mt-3.5 font-serif text-xl font-bold text-espresso">Storytelling &amp; Candid</h3>
+          <p class="mt-1.5 text-xs leading-relaxed text-espressoMuted sm:text-sm">
+            Tidak sekadar pose menghadap kamera—tangkap alur perjalanan wisudawan, interaksi hangat, serta ekspresi spontan.
+          </p>
+        </article>
+
+        <article class="rounded-2xl border border-borderWarm bg-white p-5 shadow-card">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-sage/15 text-sage font-serif text-lg font-bold">
+            03
+          </div>
+          <h3 class="mt-3.5 font-serif text-xl font-bold text-espresso">Formal Rapi &amp; Berwibawa</h3>
+          <p class="mt-1.5 text-xs leading-relaxed text-espressoMuted sm:text-sm">
+            Foto <span class="italic">full body</span>, <span class="italic">half body</span>, dan keluarga tetap terjaga kerapian toga, kebaya/jas, serta keterbacaan atribut.
+          </p>
+        </article>
+
+        <article class="rounded-2xl border border-borderWarm bg-white p-5 shadow-card">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-espresso text-cream font-serif text-lg font-bold">
+            04
+          </div>
+          <h3 class="mt-3.5 font-serif text-xl font-bold text-espresso">Dinamis &amp; Angle Kreatif</h3>
+          <p class="mt-1.5 text-xs leading-relaxed text-espressoMuted sm:text-sm">
+            Gunakan <span class="italic">fisheye / ultra-wide</span>, <span class="italic">low angle</span>, atau <span class="italic">framing</span> arsitektur kampus untuk memberi energi segar khas generasi muda.
+          </p>
+        </article>
+      </div>
+
+      <!-- Editable Visual Moodboard Cue Slots -->
+      <div class="mt-6 rounded-2xl border border-borderWarm bg-creamDark/60 p-5 sm:p-6">
+        <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+          <div>
+            <h3 class="font-serif text-xl font-bold text-espresso">
+              Catatan Moodboard Referensi (@baladaceritaa)
+            </h3>
+            <p class="text-xs text-espressoMuted">
+              Sesuaikan catatan referensi gaya per jenis foto di bawah ini agar selaras dengan katalog terbaru Balada Cerita.
+            </p>
+          </div>
+          <span class="text-[11px] font-medium text-espressoMuted">Tersimpan otomatis di browser</span>
+        </div>
+
+        <div id="moodboardGrid" class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          <!-- Populated & synced via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Session Info Bar (For Field Photographers) -->
+    <section id="sesi" class="mt-12 rounded-3xl border border-borderWarm bg-white p-6 shadow-soft sm:p-8">
+      <div class="flex flex-col justify-between gap-3 border-b border-borderWarm pb-5 sm:flex-row sm:items-center">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Identitas Lapangan</span>
+          <h2 class="mt-1 font-serif text-3xl font-bold text-espresso">Informasi Sesi Wisuda</h2>
+        </div>
+
+        <button
+          type="button"
+          id="resetAllBtn"
+          class="inline-flex items-center gap-1.5 self-start rounded-xl border border-terracotta/30 bg-terracotta/5 px-4 py-2 text-xs font-semibold text-terracotta transition hover:bg-terracotta hover:text-white sm:self-auto"
+        >
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span>Reset Checklist &amp; Sesi</span>
+        </button>
+      </div>
+
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <label for="clientName" class="block text-xs font-semibold uppercase tracking-wide text-espressoMuted">
+            Nama Klien / Wisudawan
+          </label>
+          <input
+            type="text"
+            id="clientName"
+            placeholder="Contoh: Nabila Putri, S.Ak."
+            class="mt-1.5 w-full rounded-xl border border-borderWarm bg-cream px-3.5 py-2.5 text-sm text-espresso placeholder:text-espressoMuted/50 focus:border-terracotta focus:bg-white focus:outline-none"
+          />
+        </div>
+
+        <div>
+          <label for="facultyMajor" class="block text-xs font-semibold uppercase tracking-wide text-espressoMuted">
+            Fakultas / Prodi
+          </label>
+          <input
+            type="text"
+            id="facultyMajor"
+            placeholder="Contoh: FEB — Akuntansi"
+            class="mt-1.5 w-full rounded-xl border border-borderWarm bg-cream px-3.5 py-2.5 text-sm text-espresso placeholder:text-espressoMuted/50 focus:border-terracotta focus:bg-white focus:outline-none"
+          />
+        </div>
+
+        <div>
+          <label for="sessionDateLoc" class="block text-xs font-semibold uppercase tracking-wide text-espressoMuted">
+            Tanggal &amp; Lokasi Sesi
+          </label>
+          <input
+            type="text"
+            id="sessionDateLoc"
+            placeholder="Contoh: 28 Des 2026 · Taman Kampus"
+            class="mt-1.5 w-full rounded-xl border border-borderWarm bg-cream px-3.5 py-2.5 text-sm text-espresso placeholder:text-espressoMuted/50 focus:border-terracotta focus:bg-white focus:outline-none"
+          />
+        </div>
+
+        <div>
+          <label for="photographerName" class="block text-xs font-semibold uppercase tracking-wide text-espressoMuted">
+            Fotografer Bertugas
+          </label>
+          <input
+            type="text"
+            id="photographerName"
+            placeholder="Contoh: Raka (Tim Balada Cerita)"
+            class="mt-1.5 w-full rounded-xl border border-borderWarm bg-cream px-3.5 py-2.5 text-sm text-espresso placeholder:text-espressoMuted/50 focus:border-terracotta focus:bg-white focus:outline-none"
+          />
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <label for="sessionNotes" class="block text-xs font-semibold uppercase tracking-wide text-espressoMuted">
+          Catatan Tambahan Lapangan (Request Khusus / Properti / Kondisi Cuaca)
+        </label>
+        <textarea
+          id="sessionNotes"
+          rows="2"
+          placeholder="Contoh: Klien bawa buket mawar putih & selempang biru, minta banyak angle fisheye bersama teman geng, sesi keluarga didahulukan jam 08.00."
+          class="mt-1.5 w-full rounded-xl border border-borderWarm bg-cream px-3.5 py-2.5 text-sm text-espresso placeholder:text-espressoMuted/50 focus:border-terracotta focus:bg-white focus:outline-none"
+        ></textarea>
+      </div>
+    </section>
+
+    <!-- 4. Interactive Shotlist Checklist Section -->
+    <section id="checklist" class="mt-12">
+      <div class="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Panduan Eksekusi Lapangan</span>
+          <h2 class="mt-1 font-serif text-3xl font-bold text-espresso sm:text-4xl">
+            Checklist Shotlist Wisuda
+          </h2>
+          <p class="mt-1 text-sm text-espressoMuted">
+            Centang setiap <span class="italic">shot</span> yang sudah diambil. Progres otomatis terhitung dan siap dikirim ke WA Admin.
+          </p>
+        </div>
+
+        <!-- Live Progress Summary Pill -->
+        <div class="rounded-2xl border border-borderWarm bg-white px-5 py-3.5 shadow-card sm:min-w-[290px]">
+          <div class="flex items-center justify-between text-xs font-semibold">
+            <span class="text-espressoMuted">Total Selesai</span>
+            <span id="checklistCounter" class="text-sm font-bold text-terracotta">0 / 0</span>
+          </div>
+          <div class="mt-2 h-2 w-full overflow-hidden rounded-full bg-creamDark">
+            <div
+              id="checklistProgressBar"
+              class="h-full rounded-full bg-sage transition-all duration-300"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Tabs & Bulk Helper Actions -->
+      <div class="mt-6 flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+        <div id="categoryFilters" class="no-scrollbar flex items-center gap-2 overflow-x-auto pb-1">
+          <!-- Filter buttons rendered via JS -->
+        </div>
+
+        <div class="flex items-center gap-2 self-end sm:self-auto">
+          <button
+            type="button"
+            id="checkAllVisibleBtn"
+            class="rounded-xl border border-borderWarm bg-white px-3 py-2 text-xs font-semibold text-espresso transition hover:border-sage hover:text-sage"
+          >
+            Centang Tampilan Ini
+          </button>
+          <button
+            type="button"
+            id="uncheckAllVisibleBtn"
+            class="rounded-xl border border-borderWarm bg-white px-3 py-2 text-xs font-semibold text-espressoMuted transition hover:border-terracotta hover:text-terracotta"
+          >
+            Kosongkan
+          </button>
+        </div>
+      </div>
+
+      <!-- Grouped Checklist Container -->
+      <div id="shotlistContainer" class="mt-6 space-y-8">
+        <!-- Populated via JS -->
+      </div>
+    </section>
+
+    <!-- 5. WhatsApp Admin Integration Section -->
+    <section id="kirim-wa" class="mt-14 rounded-3xl border border-borderWarm bg-white p-6 shadow-soft sm:p-8 lg:p-10">
+      <div class="grid gap-8 lg:grid-cols-12">
+        <!-- Left Controls & WA Admin Number Setup -->
+        <div class="space-y-5 lg:col-span-5">
+          <div>
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-sage/12 px-3 py-1 text-xs font-bold text-sage">
+              <span class="h-2 w-2 rounded-full bg-sage"></span>
+              Integrasi WhatsApp Admin
+            </span>
+            <h2 class="mt-2.5 font-serif text-3xl font-bold text-espresso">
+              Kirim Laporan Checklist ke WA Admin
+            </h2>
+            <p class="mt-1.5 text-sm leading-relaxed text-espressoMuted">
+              Setelah sesi selesai (atau saat pergantian <span class="italic">spot</span>), kirim rekap <span class="italic">shot</span> yang sudah terambil dan yang masih <span class="italic">pending</span> langsung ke admin Balada Cerita.
+            </p>
+          </div>
+
+          <!-- Admin WhatsApp Number Input Box -->
+          <div class="rounded-2xl border border-borderWarm bg-cream p-4 sm:p-5">
+            <label for="adminWaInput" class="block text-xs font-bold uppercase tracking-wider text-espresso">
+              Nomor WhatsApp Admin (Format Internasional)
+            </label>
+            <p class="mt-0.5 text-xs text-espressoMuted">
+              Gunakan awalan kode negara tanpa tanda <code class="rounded bg-white px-1 py-0.5 font-mono text-[11px]">+</code>, misal <code class="rounded bg-white px-1 py-0.5 font-mono text-[11px]">6285373863898</code>.
+            </p>
+
+            <div class="mt-3 flex flex-col gap-2 sm:flex-row">
+              <input
+                type="tel"
+                id="adminWaInput"
+                placeholder="6285373863898"
+                class="flex-1 rounded-xl border border-borderWarm bg-white px-3.5 py-2.5 text-sm font-medium text-espresso focus:border-sage focus:outline-none"
+              />
+              <button
+                type="button"
+                id="saveWaBtn"
+                class="rounded-xl bg-espresso px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-sage sm:text-sm"
+              >
+                Simpan Nomor
+              </button>
+            </div>
+            <p id="waValidationHint" class="mt-2 text-xs font-medium text-sage">
+              Nomor aktif tersimpan otomatis di perangkat ini.
+            </p>
+          </div>
+
+          <!-- Primary CTA Buttons -->
+          <div class="space-y-2.5 pt-1">
+            <button
+              type="button"
+              id="downloadPdfBtn"
+              class="flex w-full items-center justify-center gap-2.5 rounded-2xl bg-terracotta px-6 py-4 text-sm font-bold text-white shadow-md transition hover:bg-terracottaDark active:scale-[0.99]"
+            >
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <span>Download Laporan PDF</span>
+            </button>
+
+            <button
+              type="button"
+              id="sendWaBtn"
+              class="flex w-full items-center justify-center gap-2.5 rounded-2xl bg-sage px-6 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#32503E] active:scale-[0.99]"
+            >
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+              </svg>
+              <span>Unduh PDF &amp; Buka WA Admin</span>
+            </button>
+
+            <button
+              type="button"
+              id="copyReportBtn"
+              class="flex w-full items-center justify-center gap-2 rounded-2xl border border-borderWarm bg-cream px-5 py-3 text-sm font-semibold text-espresso transition hover:border-terracotta hover:text-terracotta"
+            >
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span id="copyReportLabel">Salin Teks Laporan</span>
+            </button>
+
+            <p class="px-1 text-center text-[11px] leading-relaxed text-espressoMuted">
+              *Karena batas teknis WhatsApp Web/App, file PDF otomatis terunduh ke perangkat agar bisa langsung dilampirkan di chat WA Admin.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Live WhatsApp Message Preview -->
+        <div class="lg:col-span-7">
+          <div class="flex h-full flex-col rounded-2xl border border-borderWarm bg-[#F5EFE6] p-4 sm:p-6">
+            <div class="flex items-center justify-between border-b border-borderWarm pb-3">
+              <div class="flex items-center gap-2">
+                <span class="h-2.5 w-2.5 rounded-full bg-sage"></span>
+                <span class="text-xs font-bold uppercase tracking-wider text-espresso">
+                  Live Preview Pesan WhatsApp
+                </span>
+              </div>
+              <span id="previewCountBadge" class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-espressoMuted">
+                0 / 0 Selesai
+              </span>
+            </div>
+
+            <pre
+              id="waMessagePreview"
+              class="mt-4 max-h-[430px] flex-1 overflow-y-auto whitespace-pre-wrap rounded-xl border border-borderWarm/80 bg-white p-4 font-sans text-xs leading-relaxed text-espresso sm:text-sm"
+            ></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-borderWarm bg-creamDark/60 py-8">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-center text-xs text-espressoMuted sm:flex-row sm:px-6 sm:text-left">
+      <div>
+        <span class="font-serif text-base font-bold text-espresso">Balada Cerita</span>
+        <span class="mx-1.5">·</span>
+        <span>@baladaceritaa — Panduan &amp; Shotlist Fotografi Wisuda</span>
+      </div>
+      <div>
+        Data sesi &amp; nomor WA admin disimpan lokal di browser perangkat Anda.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal: Quick Edit Admin WhatsApp Number -->
+  <div
+    id="waModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-espresso/50 p-4 backdrop-blur-xs"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="waModalTitle"
+  >
+    <div class="w-full max-w-md rounded-3xl border border-borderWarm bg-white p-6 shadow-xl">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <h3 id="waModalTitle" class="font-serif text-2xl font-bold text-espresso">
+            Pengaturan WA Admin
+          </h3>
+          <p class="mt-1 text-xs text-espressoMuted">
+            Nomor ini akan digunakan saat tombol <strong>Kirim Checklist ke WA Admin</strong> ditekan.
+          </p>
+        </div>
+        <button
+          type="button"
+          id="closeWaModalBtn"
+          aria-label="Tutup modal"
+          class="rounded-full p-1.5 text-espressoMuted transition hover:bg-cream hover:text-espresso"
+        >
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mt-4">
+        <label for="modalWaInput" class="block text-xs font-semibold uppercase tracking-wide text-espressoMuted">
+          Nomor WhatsApp Admin (Contoh: 6285373863898)
+        </label>
+        <input
+          type="tel"
+          id="modalWaInput"
+          placeholder="6285373863898"
+          class="mt-1.5 w-full rounded-xl border border-borderWarm bg-cream px-3.5 py-2.5 text-sm font-medium text-espresso focus:border-sage focus:bg-white focus:outline-none"
+        />
+        <p id="modalWaError" class="mt-1.5 hidden text-xs font-medium text-terracotta">
+          Masukkan minimal 8 digit angka nomor WhatsApp yang valid.
+        </p>
+      </div>
+
+      <div class="mt-6 flex items-center justify-end gap-2">
+        <button
+          type="button"
+          id="cancelWaModalBtn"
+          class="rounded-xl border border-borderWarm px-4 py-2.5 text-xs font-semibold text-espressoMuted transition hover:bg-cream hover:text-espresso sm:text-sm"
+        >
+          Batal
+        </button>
+        <button
+          type="button"
+          id="confirmWaModalBtn"
+          class="rounded-xl bg-sage px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[#32503E] sm:text-sm"
+        >
+          Simpan &amp; Gunakan
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. STATE & DATA DEFINITIONS
+    // =========================================================================
+    const STORAGE_KEYS = {
+      SESSION: 'balada_cerita_session_v1',
+      CHECKED: 'balada_cerita_checked_v1',
+      WA_ADMIN: 'balada_cerita_wa_admin_v1',
+      MOODBOARD: 'balada_cerita_moodboard_v1',
+    };
+
+    const DEFAULT_WA_NUMBER = '6285373863898';
+
+    const DEFAULT_SESSION = {
+      clientName: '',
+      facultyMajor: '',
+      sessionDateLoc: '',
+      photographerName: '',
+      sessionNotes: '',
+    };
+
+    const DEFAULT_MOODBOARD = [
+      {
+        id: 'mb_fullbody',
+        tag: 'Full Body',
+        title: 'Postur Utuh & Elegan',
+        note: 'Tampak penuh dari ujung kepala hingga alas kaki; toga & kebaya/jas tertata rapi tanpa kusut.',
+      },
+      {
+        id: 'mb_detail',
+        tag: 'Detail',
+        title: 'Selempang, Buket & Aksesori',
+        note: 'Pastikan nama/gelar pada selempang terbaca jelas, buket terbingkai manis, dan detail busana ikut terpotret.',
+      },
+      {
+        id: 'mb_fisheye',
+        tag: 'Fisheye / Wide',
+        title: 'Energi Kampus & Perspektif Luas',
+        note: 'Angle lebar/fisheye untuk menonjolkan kemegahan bangunan kampus, langit, atau keakraban rombongan.',
+      },
+      {
+        id: 'mb_candid',
+        tag: 'Candid & Cerita',
+        title: 'Gerak Alami & Interaksi',
+        note: 'Langkah berjalan, menoleh hangat, memutar toga, pelukan keluarga, serta ekspresi tawa lepas.',
+      },
+      {
+        id: 'mb_group',
+        tag: 'Grup',
+        title: 'Keluarga Rapi & Teman Ekspresif',
+        note: 'Formasi keluarga simetris dan semua wajah terlihat jelas; foto teman padukan pose rapi & gaya bebas.',
+      },
+    ];
+
+    const CATEGORIES = [
+      { id: 'all', label: 'Semua Shotlist' },
+      { id: 'solo', label: 'Solo / Personal' },
+      { id: 'detail', label: 'Detail & Estetik' },
+      { id: 'kreatif', label: 'Angle Kreatif & Cerita' },
+      { id: 'grup', label: 'Grup (Keluarga & Teman)' },
+      { id: 'teknis', label: 'Standar Teknis & Handover' },
+    ];
+
+    const SHOTLIST_ITEMS = [
+      // Solo / Personal Portrait
+      {
+        id: 'solo_full_formal',
+        category: 'solo',
+        categoryLabel: 'Solo / Personal',
+        title: 'Full Body Formal',
+        tip: 'Framing penuh dari ujung kepala hingga sepatu. Toga, kebaya/jas, dan atribut rapi; pegang map ijazah atau buket secara natural.',
+      },
+      {
+        id: 'solo_full_candid',
+        category: 'solo',
+        categoryLabel: 'Solo / Personal',
+        title: 'Full Body Candid / Motion',
+        tip: 'Berjalan santai mendekat/menjauh, menoleh sambil tersenyum, atau memutar rok/jubah toga dengan gerak yang mengalir.',
+      },
+      {
+        id: 'solo_half_body',
+        category: 'solo',
+        categoryLabel: 'Solo / Personal',
+        title: 'Medium Shot / Half Body',
+        tip: 'Potongan pinggang ke atas dengan fokus pada ekspresi wajah, posisi topi toga pas, dan tulisan selempang terbaca jelas.',
+      },
+      {
+        id: 'solo_closeup',
+        category: 'solo',
+        categoryLabel: 'Solo / Personal',
+        title: 'Close-Up Portrait',
+        tip: 'Framing dada/bahu ke atas, ekspresi hangat & natural, serta latar belakang lembut (bokeh) khas potret bercerita.',
+      },
+      {
+        id: 'solo_lempar_toga',
+        category: 'solo',
+        categoryLabel: 'Solo / Personal',
+        title: 'Lempar Toga / Selebrasi',
+        tip: 'Gunakan shutter speed tinggi (minimal 1/1000s) agar topi toga dan gerakan tangan tajam tanpa blur berlebih.',
+      },
+
+      // Detail & Estetik
+      {
+        id: 'detail_atribut',
+        category: 'detail',
+        categoryLabel: 'Detail & Estetik',
+        title: 'Detail Atribut Wisuda (Selempang, Samir, Pin, Medali)',
+        tip: 'Periksa ejaan nama, gelar, atau tulisan cumlaude pada selempang agar tidak terlipat atau terbalik saat dipotret.',
+      },
+      {
+        id: 'detail_properti',
+        category: 'detail',
+        categoryLabel: 'Detail & Estetik',
+        title: 'Detail Properti Utama (Buket Bunga & Map/Tabung Ijazah)',
+        tip: 'Ambil close-up saat dipegang klien maupun detail properti di spot estetik yang mendukung tone Balada Cerita.',
+      },
+      {
+        id: 'detail_busana',
+        category: 'detail',
+        categoryLabel: 'Detail & Estetik',
+        title: 'Detail Busana & Aksesori (Sepatu, Brokat/Jas, Bros, Jam)',
+        tip: 'Abadikan sentuhan akhir penampilan seperti sepatu wisuda, detail kain/brokat, bros, atau jam tangan.',
+      },
+
+      // Angle Kreatif & Storytelling
+      {
+        id: 'kreatif_fisheye',
+        category: 'kreatif',
+        categoryLabel: 'Angle Kreatif & Cerita',
+        title: 'Foto Fisheye / Ultra-Wide',
+        tip: 'Gunakan lensa fisheye atau ultra-wide untuk nuansa energik, kekinian, dan menangkap kemegahan gedung kampus atau langit.',
+      },
+      {
+        id: 'kreatif_back_shoulder',
+        category: 'kreatif',
+        categoryLabel: 'Angle Kreatif & Cerita',
+        title: 'Over-the-Shoulder / Back View',
+        tip: 'Arahkan klien menghadap area kampus atau momen perayaan sambil melihat arah tujuan sebagai simbol perjalanan baru.',
+      },
+      {
+        id: 'kreatif_framing_ref',
+        category: 'kreatif',
+        categoryLabel: 'Angle Kreatif & Cerita',
+        title: 'Natural Framing / Reflection',
+        tip: 'Manfaatkan pilar, daun, bayangan, atau pantulan kaca/permukaan untuk membingkai subjek secara artistik.',
+      },
+      {
+        id: 'kreatif_candid_cerita',
+        category: 'kreatif',
+        categoryLabel: 'Angle Kreatif & Cerita',
+        title: 'Momen Candid & Interaksi Hangat',
+        tip: 'Tangkap obrolan ringan, senyum lepas, atau bantuan merapikan toga/selempang agar cerita sesi terasa hidup.',
+      },
+
+      // Grup (Keluarga & Teman)
+      {
+        id: 'grup_keluarga_formal',
+        category: 'grup',
+        categoryLabel: 'Grup (Keluarga & Teman)',
+        title: 'Foto Keluarga Formal',
+        tip: 'Susun formasi rapi dan seimbang; pastikan wajah seluruh anggota keluarga terlihat jelas dan tidak ada yang terpejam.',
+      },
+      {
+        id: 'grup_keluarga_hangat',
+        category: 'grup',
+        categoryLabel: 'Grup (Keluarga & Teman)',
+        title: 'Foto Keluarga Hangat (Pelukan, Tos, Tawa)',
+        tip: 'Arahkan interaksi penuh kasih sayang bersama orang tua/saudara agar tercipta momen emosional yang tulus.',
+      },
+      {
+        id: 'grup_teman',
+        category: 'grup',
+        categoryLabel: 'Grup (Keluarga & Teman)',
+        title: 'Foto Teman / Angkatan (Formal, Freestyle, Wide/Fisheye)',
+        tip: 'Kombinasikan pose rapi bersama sahabat/teman seangkatan dengan gaya bebas dan wide/fisheye untuk kesan ramai & seru.',
+      },
+
+      // Standar Teknis & Handover
+      {
+        id: 'teknis_headroom_rasio',
+        category: 'teknis',
+        categoryLabel: 'Standar Teknis & Handover',
+        title: 'Komposisi Aman (Headroom Topi Toga & Rasio ~70:30)',
+        tip: 'Sisakan ruang atas kepala agar topi/tali toga tidak terpotong; targetkan sekitar 70% Portrait dan 30% Landscape.',
+      },
+      {
+        id: 'teknis_cahaya_bg',
+        category: 'teknis',
+        categoryLabel: 'Standar Teknis & Handover',
+        title: 'Pencahayaan Merata & Latar Belakang Bersih',
+        tip: 'Hindari harsh shadow di wajah saat terik, hindari objek "tumbuh" dari kepala, dan singkirkan barang bawaan dari frame.',
+      },
+      {
+        id: 'teknis_handover_drive',
+        category: 'teknis',
+        categoryLabel: 'Standar Teknis & Handover',
+        title: 'Upload File ke Google Drive Sesuai Format Penamaan',
+        tip: 'Kirim file sesuai SOP Balada Cerita dengan nama folder rapi (misal: TANGGAL_NAMAKLIEN_FAKULTAS) dan simpan backup.',
+      },
+    ];
+
+    // Runtime App State
+    let activeCategory = 'all';
+    let sessionData = loadJson(STORAGE_KEYS.SESSION, DEFAULT_SESSION);
+    let checkedIds = loadJson(STORAGE_KEYS.CHECKED, []);
+    let moodboardData = loadJson(STORAGE_KEYS.MOODBOARD, DEFAULT_MOODBOARD);
+    let adminWaNumber = sanitizeWaNumber(localStorage.getItem(STORAGE_KEYS.WA_ADMIN) || DEFAULT_WA_NUMBER);
+
+    // =========================================================================
+    // 2. STORAGE & UTILITY HELPERS
+    // =========================================================================
+    function loadJson(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        if (!raw) return structuredClone(fallback);
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(fallback)) {
+          return Array.isArray(parsed) ? parsed : structuredClone(fallback);
+        }
+        return { ...structuredClone(fallback), ...parsed };
+      } catch (err) {
+        console.warn('Gagal membaca storage:', key, err);
+        return structuredClone(fallback);
+      }
+    }
+
+    function saveJson(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (err) {
+        console.warn('Gagal menyimpan ke storage:', key, err);
+      }
+    }
+
+    function sanitizeWaNumber(raw) {
+      let digits = String(raw || '').replace(/\D/g, '');
+      if (digits.startsWith('0')) {
+        digits = '62' + digits.slice(1);
+      }
+      return digits;
+    }
+
+    function formatWaDisplay(digits) {
+      if (!digits) return 'Belum diatur';
+      return '+' + digits;
+    }
+
+    let toastTimeout = null;
+    function showToast(message) {
+      const banner = document.getElementById('toastBanner');
+      const label = document.getElementById('toastMessage');
+      if (!banner || !label) return;
+
+      label.textContent = message;
+      banner.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+      banner.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+        banner.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    // =========================================================================
+    // 3. RENDER FUNCTIONS
+    // =========================================================================
+    function renderMoodboard() {
+      const grid = document.getElementById('moodboardGrid');
+      if (!grid) return;
+
+      grid.innerHTML = moodboardData
+        .map(
+          (item, index) => `
+          <div class="flex flex-col justify-between rounded-xl border border-borderWarm bg-white p-3.5 shadow-2xs">
+            <div>
+              <span class="inline-block rounded-full bg-terracotta/12 px-2.5 py-0.5 text-[11px] font-bold text-terracotta">
+                ${escapeHtml(item.tag)}
+              </span>
+              <h4 class="mt-2 font-serif text-base font-bold text-espresso">
+                ${escapeHtml(item.title)}
+              </h4>
+            </div>
+            <textarea
+              data-mood-index="${index}"
+              rows="3"
+              aria-label="Catatan moodboard ${escapeHtml(item.tag)}"
+              class="moodboard-input mt-2 w-full resize-none rounded-lg border border-borderWarm/80 bg-cream/70 p-2 text-xs leading-relaxed text-espressoMuted focus:border-terracotta focus:bg-white focus:text-espresso focus:outline-none"
+            >${escapeHtml(item.note)}</textarea>
+          </div>
+        `
+        )
+        .join('');
+
+      grid.querySelectorAll('.moodboard-input').forEach((textarea) => {
+        textarea.addEventListener('input', (e) => {
+          const idx = Number(e.target.dataset.moodIndex);
+          if (moodboardData[idx]) {
+            moodboardData[idx].note = e.target.value;
+            saveJson(STORAGE_KEYS.MOODBOARD, moodboardData);
+          }
+        });
+      });
+    }
+
+    function renderFilterButtons() {
+      const container = document.getElementById('categoryFilters');
+      if (!container) return;
+
+      container.innerHTML = CATEGORIES.map((cat) => {
+        const isActive = activeCategory === cat.id;
+        const count =
+          cat.id === 'all'
+            ? SHOTLIST_ITEMS.length
+            : SHOTLIST_ITEMS.filter((item) => item.category === cat.id).length;
+
+        const doneCount =
+          cat.id === 'all'
+            ? checkedIds.length
+            : SHOTLIST_ITEMS.filter((item) => item.category === cat.id && checkedIds.includes(item.id)).length;
+
+        return `
+          <button
+            type="button"
+            data-category="${cat.id}"
+            class="filter-btn inline-flex shrink-0 items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
+              isActive
+                ? 'bg-espresso text-white shadow-xs'
+                : 'border border-borderWarm bg-white text-espressoMuted hover:border-espresso hover:text-espresso'
+            }"
+          >
+            <span>${escapeHtml(cat.label)}</span>
+            <span class="rounded-full px-1.5 py-0.5 text-[11px] ${
+              isActive ? 'bg-white/20 text-white' : 'bg-cream text-espressoMuted'
+            }">${doneCount}/${count}</span>
+          </button>
+        `;
+      }).join('');
+
+      container.querySelectorAll('.filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.category;
+          renderFilterButtons();
+          renderShotlist();
+        });
+      });
+    }
+
+    function renderShotlist() {
+      const container = document.getElementById('shotlistContainer');
+      if (!container) return;
+
+      const visibleCategories =
+        activeCategory === 'all'
+          ? CATEGORIES.filter((c) => c.id !== 'all')
+          : CATEGORIES.filter((c) => c.id === activeCategory);
+
+      container.innerHTML = visibleCategories
+        .map((cat) => {
+          const items = SHOTLIST_ITEMS.filter((item) => item.category === cat.id);
+          const doneInCat = items.filter((item) => checkedIds.includes(item.id)).length;
+
+          return `
+            <div class="rounded-3xl border border-borderWarm bg-white/90 p-5 shadow-card sm:p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-borderWarm pb-3.5">
+                <div class="flex items-center gap-2.5">
+                  <span class="h-2.5 w-2.5 rounded-full bg-terracotta"></span>
+                  <h3 class="font-serif text-2xl font-bold text-espresso">${escapeHtml(cat.label)}</h3>
+                </div>
+                <span class="rounded-full bg-cream px-3 py-1 text-xs font-semibold text-espressoMuted">
+                  ${doneInCat} dari ${items.length} selesai
+                </span>
+              </div>
+
+              <div class="mt-4 grid gap-3 md:grid-cols-2">
+                ${items
+                  .map((item) => {
+                    const isChecked = checkedIds.includes(item.id);
+                    return `
+                      <label
+                        for="shot_${item.id}"
+                        class="group flex cursor-pointer items-start gap-3.5 rounded-2xl border p-4 transition ${
+                          isChecked
+                            ? 'border-sage/40 bg-sage/[0.06]'
+                            : 'border-borderWarm/80 bg-cream/45 hover:border-terracotta/50 hover:bg-white'
+                        }"
+                      >
+                        <input
+                          type="checkbox"
+                          id="shot_${item.id}"
+                          value="${item.id}"
+                          ${isChecked ? 'checked' : ''}
+                          class="shot-checkbox sr-only"
+                        />
+                        <span class="shot-box mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border-2 border-espressoMuted/40 bg-white transition">
+                          <svg class="h-3.5 w-3.5 text-white opacity-0 transition duration-150" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                          </svg>
+                        </span>
+
+                        <div class="min-w-0 flex-1">
+                          <div class="flex items-start justify-between gap-2">
+                            <span class="text-sm font-bold leading-snug transition ${
+                              isChecked ? 'text-sage line-through decoration-sage/60' : 'text-espresso'
+                            }">
+                              ${escapeHtml(item.title)}
+                            </span>
+                          </div>
+                          <p class="mt-1 text-xs leading-relaxed text-espressoMuted">
+                            ${escapeHtml(item.tip)}
+                          </p>
+                        </div>
+                      </label>
+                    `;
+                  })
+                  .join('')}
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+
+      container.querySelectorAll('input.shot-checkbox').forEach((checkbox) => {
+        checkbox.addEventListener('change', (e) => {
+          const id = e.target.value;
+          if (e.target.checked) {
+            if (!checkedIds.includes(id)) checkedIds.push(id);
+          } else {
+            checkedIds = checkedIds.filter((itemId) => itemId !== id);
+          }
+          saveJson(STORAGE_KEYS.CHECKED, checkedIds);
+          syncAllUI();
+        });
+      });
+    }
+
+    function updateProgressAndPreview() {
+      const total = SHOTLIST_ITEMS.length;
+      const done = checkedIds.length;
+      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+
+      // Hero & Checklist Progress
+      const heroClient = document.getElementById('heroClientName');
+      const heroProgText = document.getElementById('heroProgressText');
+      const heroProgBar = document.getElementById('heroProgressBar');
+      const heroWa = document.getElementById('heroWaDisplay');
+      const checklistCounter = document.getElementById('checklistCounter');
+      const checklistBar = document.getElementById('checklistProgressBar');
+      const previewBadge = document.getElementById('previewCountBadge');
+      const previewBox = document.getElementById('waMessagePreview');
+
+      if (heroClient) {
+        heroClient.textContent = sessionData.clientName.trim() || 'Sesi Belum Bernama';
+      }
+      if (heroProgText) {
+        heroProgText.textContent = `${done} / ${total} (${pct}%)`;
+      }
+      if (heroProgBar) {
+        heroProgBar.style.width = `${pct}%`;
+      }
+      if (heroWa) {
+        heroWa.textContent = formatWaDisplay(adminWaNumber);
+      }
+      if (checklistCounter) {
+        checklistCounter.textContent = `${done} / ${total} (${pct}%)`;
+      }
+      if (checklistBar) {
+        checklistBar.style.width = `${pct}%`;
+      }
+      if (previewBadge) {
+        previewBadge.textContent = `${done} / ${total} Selesai (${pct}%)`;
+      }
+      if (previewBox) {
+        previewBox.textContent = buildWhatsAppReportText();
+      }
+    }
+
+    function syncAllUI() {
+      renderFilterButtons();
+      renderShotlist();
+      updateProgressAndPreview();
+    }
+
+    // =========================================================================
+    // 4. WHATSAPP REPORT GENERATOR & ACTIONS
+    // =========================================================================
+    function buildWhatsAppReportText() {
+      const total = SHOTLIST_ITEMS.length;
+      const doneItems = SHOTLIST_ITEMS.filter((item) => checkedIds.includes(item.id));
+      const pendingItems = SHOTLIST_ITEMS.filter((item) => !checkedIds.includes(item.id));
+      const pct = total > 0 ? Math.round((doneItems.length / total) * 100) : 0;
+
+      const klien = sessionData.clientName.trim() || '-';
+      const fakultas = sessionData.facultyMajor.trim() || '-';
+      const tanggalLokasi = sessionData.sessionDateLoc.trim() || '-';
+      const fotografer = sessionData.photographerName.trim() || '-';
+      const catatan = sessionData.sessionNotes.trim() || '-';
+
+      const completedLines =
+        doneItems.length > 0
+          ? doneItems.map((it) => `  • [v] ${it.title} (${it.categoryLabel})`).join('\n')
+          : '  • Belum ada shot yang dicentang';
+
+      const pendingLines =
+        pendingItems.length > 0
+          ? pendingItems.map((it) => `  • [ ] ${it.title} (${it.categoryLabel})`).join('\n')
+          : '  • Semua shotlist sudah selesai!';
+
+      return [
+        `*LAPORAN SHOTLIST WISUDA — BALADA CERITA (@baladaceritaa)*`,
+        `====================================`,
+        `*Info Sesi*`,
+        `• Klien: ${klien}`,
+        `• Fakultas/Prodi: ${fakultas}`,
+        `• Tanggal & Lokasi: ${tanggalLokasi}`,
+        `• Fotografer: ${fotografer}`,
+        ``,
+        `*Ringkasan Progres: ${doneItems.length}/${total} (${pct}%)*`,
+        ``,
+        `*Sudah Diambil (${doneItems.length}):*`,
+        completedLines,
+        ``,
+        `*Belum Diambil / Pending (${pendingItems.length}):*`,
+        pendingLines,
+        ``,
+        `*Catatan Lapangan:*`,
+        catatan,
+      ].join('\n');
+    }
+
+    function sendToWhatsAppAdmin() {
+      const cleanNumber = sanitizeWaNumber(adminWaNumber);
+      if (!cleanNumber || cleanNumber.length < 8) {
+        showToast('Atur nomor WhatsApp Admin yang valid terlebih dahulu.');
+        openWaModal();
+        return;
+      }
+
+      // Generate & download PDF report first so photographer can attach it directly in WA
+      const pdfFileName = generatePdfReport();
+      const messageText =
+        buildWhatsAppReportText() +
+        `\n\n📎 *File PDF terlampir:* ${pdfFileName}`;
+
+      const waUrl = `https://wa.me/${cleanNumber}?text=${encodeURIComponent(messageText)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+      showToast('PDF terunduh! Silakan lampirkan di chat WA Admin.');
+    }
+
+    function generatePdfReport() {
+      if (!window.jspdf || !window.jspdf.jsPDF) {
+        showToast('Library PDF sedang dimuat, coba sesaat lagi.');
+        return 'Laporan-Shotlist-Balada-Cerita.pdf';
+      }
+
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
+      const pageW = doc.internal.pageSize.getWidth();
+      const pageH = doc.internal.pageSize.getHeight();
+      const margin = 15;
+      const contentW = pageW - margin * 2;
+      let y = 0;
+
+      const klien = sessionData.clientName.trim() || 'Sesi_Wisuda';
+      const fakultas = sessionData.facultyMajor.trim() || '-';
+      const tanggalLokasi = sessionData.sessionDateLoc.trim() || '-';
+      const fotografer = sessionData.photographerName.trim() || '-';
+      const catatan = sessionData.sessionNotes.trim() || '-';
+      const total = SHOTLIST_ITEMS.length;
+      const doneItems = SHOTLIST_ITEMS.filter((i) => checkedIds.includes(i.id));
+      const pendingItems = SHOTLIST_ITEMS.filter((i) => !checkedIds.includes(i.id));
+      const pct = total > 0 ? Math.round((doneItems.length / total) * 100) : 0;
+
+      // Wine editorial header banner
+      doc.setFillColor(59, 10, 26); // #3B0A1A
+      doc.rect(0, 0, pageW, 38, 'F');
+
+      doc.setTextColor(253, 248, 250);
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(20);
+      doc.text('BALADA CERITA', margin, 17);
+
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(10);
+      doc.setTextColor(242, 182, 198);
+      doc.text('@baladaceritaa  |  Laporan Shotlist Wisuda', margin, 25);
+
+      doc.setFontSize(9);
+      doc.setTextColor(253, 248, 250);
+      doc.text(`Progres: ${doneItems.length}/${total} (${pct}%)`, pageW - margin, 17, { align: 'right' });
+      doc.text(`Admin WA: +${adminWaNumber}`, pageW - margin, 25, { align: 'right' });
+
+      y = 48;
+
+      // Session info card
+      doc.setFillColor(249, 242, 245);
+      doc.setDrawColor(217, 91, 122);
+      doc.roundedRect(margin, y, contentW, 34, 3, 3, 'FD');
+
+      doc.setTextColor(59, 10, 26);
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(11);
+      doc.text('INFORMASI SESI WISUDA', margin + 5, y + 8);
+
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(9.5);
+      doc.setTextColor(45, 20, 28);
+      doc.text(`Klien / Wisudawan : ${klien}`, margin + 5, y + 16);
+      doc.text(`Fakultas / Prodi  : ${fakultas}`, margin + 5, y + 22);
+      doc.text(`Tanggal & Lokasi  : ${tanggalLokasi}`, margin + 5, y + 28);
+      doc.text(`Fotografer        : ${fotografer}`, pageW / 2 + 4, y + 16);
+      doc.text(`Status Selesai    : ${doneItems.length} dari ${total} shot (${pct}%)`, pageW / 2 + 4, y + 22);
+
+      y += 44;
+
+      // Helper for page break
+      const checkPage = (needed = 12) => {
+        if (y + needed > pageH - 18) {
+          doc.addPage();
+          y = 20;
+        }
+      };
+
+      // Completed Shots Section
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(11);
+      doc.setTextColor(25, 115, 84);
+      doc.text(`SUDAH DIAMBIL (${doneItems.length})`, margin, y);
+      y += 6;
+
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(9);
+      doc.setTextColor(40, 40, 40);
+      if (doneItems.length === 0) {
+        doc.text('- Belum ada shot yang dicentang.', margin + 3, y);
+        y += 6;
+      } else {
+        doneItems.forEach((it) => {
+          const line = `[OK]  ${it.title}  (${it.categoryLabel})`;
+          const split = doc.splitTextToSize(line, contentW - 6);
+          checkPage(split.length * 5 + 2);
+          doc.text(split, margin + 3, y);
+          y += split.length * 5 + 1.5;
+        });
+      }
+
+      y += 6;
+      checkPage(16);
+
+      // Pending Shots Section
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(11);
+      doc.setTextColor(184, 61, 94);
+      doc.text(`BELUM DIAMBIL / PENDING (${pendingItems.length})`, margin, y);
+      y += 6;
+
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(9);
+      doc.setTextColor(60, 60, 60);
+      if (pendingItems.length === 0) {
+        doc.text('Semua shotlist wajib sudah selesai diambil!', margin + 3, y);
+        y += 6;
+      } else {
+        pendingItems.forEach((it) => {
+          const line = `[  ]  ${it.title}  (${it.categoryLabel})`;
+          const split = doc.splitTextToSize(line, contentW - 6);
+          checkPage(split.length * 5 + 2);
+          doc.text(split, margin + 3, y);
+          y += split.length * 5 + 1.5;
+        });
+      }
+
+      y += 6;
+      checkPage(20);
+
+      // Notes Section
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(11);
+      doc.setTextColor(59, 10, 26);
+      doc.text('CATATAN LAPANGAN', margin, y);
+      y += 6;
+
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(9.5);
+      doc.setTextColor(45, 45, 45);
+      const noteLines = doc.splitTextToSize(catatan, contentW - 4);
+      checkPage(noteLines.length * 5 + 4);
+      doc.text(noteLines, margin + 2, y);
+
+      // Footer
+      doc.setFontSize(8);
+      doc.setTextColor(140, 110, 120);
+      doc.text(
+        `Dibuat otomatis melalui Panduan Shotlist Balada Cerita (@baladaceritaa)`,
+        pageW / 2,
+        pageH - 10,
+        { align: 'center' }
+      );
+
+      const safeName = klien.replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 32);
+      const fileName = `Shotlist_BaladaCerita_${safeName}.pdf`;
+      doc.save(fileName);
+      showToast(`File ${fileName} berhasil diunduh.`);
+      return fileName;
+    }
+
+    function copyReportToClipboard() {
+      const text = buildWhatsAppReportText();
+      const labelEl = document.getElementById('copyReportLabel');
+
+      const onSuccess = () => {
+        showToast('Teks laporan checklist berhasil disalin!');
+        if (labelEl) {
+          const prev = labelEl.textContent;
+          labelEl.textContent = 'Tersalin ke Clipboard';
+          setTimeout(() => {
+            labelEl.textContent = prev;
+          }, 1800);
+        }
+      };
+
+      // Use execCommand fallback compatible with sandboxed/iframe contexts
+      try {
+        const tempArea = document.createElement('textarea');
+        tempArea.value = text;
+        tempArea.setAttribute('readonly', '');
+        tempArea.style.position = 'fixed';
+        tempArea.style.left = '-9999px';
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(tempArea);
+        if (ok) {
+          onSuccess();
+          return;
+        }
+      } catch (err) {
+        // Fallback below
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(onSuccess).catch(() => {
+          showToast('Silakan salin manual dari kotak preview.');
+        });
+      }
+    }
+
+    // =========================================================================
+    // 5. MODAL & EVENT LISTENERS SETUP
+    // =========================================================================
+    function openWaModal() {
+      const modal = document.getElementById('waModal');
+      const input = document.getElementById('modalWaInput');
+      const err = document.getElementById('modalWaError');
+      if (!modal || !input) return;
+
+      input.value = adminWaNumber;
+      if (err) err.classList.add('hidden');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      input.focus();
+    }
+
+    function closeWaModal() {
+      const modal = document.getElementById('waModal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function applyWaNumber(rawValue, showErrorOnModal = false) {
+      const digits = sanitizeWaNumber(rawValue);
+      if (!digits || digits.length < 8) {
+        if (showErrorOnModal) {
+          const err = document.getElementById('modalWaError');
+          if (err) err.classList.remove('hidden');
+        } else {
+          showToast('Nomor WA minimal 8 digit angka (contoh: 6285373863898).');
+        }
+        return false;
+      }
+
+      adminWaNumber = digits;
+      localStorage.setItem(STORAGE_KEYS.WA_ADMIN, adminWaNumber);
+
+      const inlineInput = document.getElementById('adminWaInput');
+      const modalInput = document.getElementById('modalWaInput');
+      const hint = document.getElementById('waValidationHint');
+      if (inlineInput) inlineInput.value = adminWaNumber;
+      if (modalInput) modalInput.value = adminWaNumber;
+      if (hint) {
+        hint.textContent = `Nomor aktif tersimpan: +${adminWaNumber}`;
+      }
+
+      updateProgressAndPreview();
+      showToast(`Nomor WA Admin disimpan (+${adminWaNumber})`);
+      return true;
+    }
+
+    function bindSessionInputs() {
+      const fields = [
+        { id: 'clientName', key: 'clientName' },
+        { id: 'facultyMajor', key: 'facultyMajor' },
+        { id: 'sessionDateLoc', key: 'sessionDateLoc' },
+        { id: 'photographerName', key: 'photographerName' },
+        { id: 'sessionNotes', key: 'sessionNotes' },
+      ];
+
+      fields.forEach(({ id, key }) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.value = sessionData[key] || '';
+        el.addEventListener('input', (e) => {
+          sessionData[key] = e.target.value;
+          saveJson(STORAGE_KEYS.SESSION, sessionData);
+          updateProgressAndPreview();
+        });
+      });
+    }
+
+    function bindActionButtons() {
+      // Inline WA Save
+      const inlineWaInput = document.getElementById('adminWaInput');
+      if (inlineWaInput) {
+        inlineWaInput.value = adminWaNumber;
+      }
+
+      document.getElementById('saveWaBtn')?.addEventListener('click', () => {
+        applyWaNumber(inlineWaInput?.value || '', false);
+      });
+
+      // Modal open/close/save
+      document.getElementById('openWaModalBtn')?.addEventListener('click', openWaModal);
+      document.getElementById('closeWaModalBtn')?.addEventListener('click', closeWaModal);
+      document.getElementById('cancelWaModalBtn')?.addEventListener('click', closeWaModal);
+      document.getElementById('waModal')?.addEventListener('click', (e) => {
+        if (e.target.id === 'waModal') closeWaModal();
+      });
+
+      document.getElementById('confirmWaModalBtn')?.addEventListener('click', () => {
+        const val = document.getElementById('modalWaInput')?.value || '';
+        if (applyWaNumber(val, true)) {
+          closeWaModal();
+        }
+      });
+      // Send WA, Download PDF & Copy Report
+      document.getElementById('downloadPdfBtn')?.addEventListener('click', generatePdfReport);
+      document.getElementById('sendWaBtn')?.addEventListener('click', sendToWhatsAppAdmin);
+      document.getElementById('copyReportBtn')?.addEventListener('click', copyReportToClipboard);
+
+      // Bulk check/uncheck for currently active category filter
+      document.getElementById('checkAllVisibleBtn')?.addEventListener('click', () => {
+        const targets =
+          activeCategory === 'all'
+            ? SHOTLIST_ITEMS
+            : SHOTLIST_ITEMS.filter((item) => item.category === activeCategory);
+
+        targets.forEach((item) => {
+          if (!checkedIds.includes(item.id)) checkedIds.push(item.id);
+        });
+        saveJson(STORAGE_KEYS.CHECKED, checkedIds);
+        syncAllUI();
+        showToast('Semua item pada tampilan ini dicentang.');
+      });
+
+      document.getElementById('uncheckAllVisibleBtn')?.addEventListener('click', () => {
+        const targetIds = new Set(
+          (activeCategory === 'all'
+            ? SHOTLIST_ITEMS
+            : SHOTLIST_ITEMS.filter((item) => item.category === activeCategory)
+          ).map((item) => item.id)
+        );
+
+        checkedIds = checkedIds.filter((id) => !targetIds.has(id));
+        saveJson(STORAGE_KEYS.CHECKED, checkedIds);
+        syncAllUI();
+        showToast('Centang pada tampilan ini dikosongkan.');
+      });
+
+      // Full reset session & checklist
+      document.getElementById('resetAllBtn')?.addEventListener('click', () => {
+        sessionData = structuredClone(DEFAULT_SESSION);
+        checkedIds = [];
+        saveJson(STORAGE_KEYS.SESSION, sessionData);
+        saveJson(STORAGE_KEYS.CHECKED, checkedIds);
+        bindSessionInputs();
+        syncAllUI();
+        showToast('Data sesi & checklist direset ke awal.');
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // =========================================================================
+    // 6. INITIALIZATION
+    // =========================================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      renderMoodboard();
+      bindSessionInputs();
+      bindActionButtons();
+      syncAllUI();
+    });
+  </script>
+</body>
+</html>
